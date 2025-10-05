@@ -90,10 +90,11 @@
             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div x-show="open" x-transition.origin.top.left @mouseenter="open=true" @mouseleave="open=false" class="{{ $dropWrap }}">
-            <a href="#" class="{{ $dropItem }}">Kurikulum</a>
-            <a href="#" class="{{ $dropItem }}">Program Unggulan</a>
-            <a href="#" class="{{ $dropItem }}">Kalender Akademik</a>
-            <a href="#" class="{{ $dropItem }}">Prestasi</a>
+            <a href="/404" class="{{ $dropItem }}">Kalender Akademik</a>
+            <a href="{{ route('kurikulum-sekolah') }}" class="{{ $dropItem }}">Kurikulum Sekolah</a>
+            <a href="{{ route('program-sekolah') }}" class="{{ $dropItem }}">Program Sekolah</a>
+            <a href="{{ route('ekstrakulikuler') }}" class="{{ $dropItem }}">Ekstrakulikuler</a>
+            <a href="{{ route('tenaga-pendidik') }}" class="{{ $dropItem }}">Tenaga Pendidik</a>
           </div>
         </div>
 
@@ -104,15 +105,22 @@
             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div x-show="open" x-transition.origin.top.left @mouseenter="open=true" @mouseleave="open=false" class="{{ $dropWrap }}">
-            <a href="#" class="{{ $dropItem }}">Info Pendaftaran</a>
-            <a href="#" class="{{ $dropItem }}">Biaya &amp; Beasiswa</a>
-            <a href="#" class="{{ $dropItem }}">FAQ</a>
+            <div class="pl-4 pt-1 pb-2 space-y-1">
+          <a class="{{ $dropItem }}" href="{{ route('alur-pendaftaran') }}">Alur Pendaftaran</a>
+          <a class="{{ $dropItem }}" href="{{ route('syarat-pendaftaran') }}">Syarat Pendaftaran</a>
+          <a class="{{ $dropItem }}" href="{{ route('materi-seleksi') }}">Materi Tes Seleksi</a>
+          <a href="javascript:void(0)" class="{{ $dropItem }}" @click="openBrosur = true">
+               Download Brosur
+          </a>
+          <a class="{{ $dropItem }}" href="/404">PBM Online</a>
+          <a class="{{ $dropItem }}" href="{{ route('faq') }}">FAQ</a>
+        </div>
           </div>
         </div>
 
-        <a href="#" class="{{ $linkBase }}">Galeri</a>
-        <a href="#" class="{{ $linkBase }}">Berita</a>
-        <a href="#" class="{{ $linkBase }}">Kontak</a>
+        <a href="{{ route('galery') }}" class="{{ $linkBase }}">Galeri</a>
+        <a href="{{ route('berita') }}" class="{{ $linkBase }}">Berita</a>
+        <a href="{{ route('kontak') }}" class="{{ $linkBase }}">Kontak</a>
 
         <a href="#" class="ml-2 inline-flex items-center gap-2 rounded-lg bg-brand-green px-4 py-2 text-white font-semibold shadow hover:bg-brand-dark">
           PENDAFTARAN
@@ -172,10 +180,11 @@
           Akademik
         </summary>
         <div class="pl-4 pt-1 pb-2 space-y-1">
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="#">Kurikulum</a>
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="#">Program Unggulan</a>
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="#">Kalender Akademik</a>
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="#">Prestasi</a>
+         <a href="/404" class="block px-3 py-1.5 rounded hover:bg-green-50">Kalender Akademik</a>
+            <a href="{{ route('kurikulum-sekolah') }}" class="block px-3 py-1.5 rounded hover:bg-green-50">Kurikulum Sekolah</a>
+            <a href="{{ route('program-sekolah') }}" class="block px-3 py-1.5 rounded hover:bg-green-50">Program Sekolah</a>
+            <a href="{{ route('ekstrakulikuler') }}" class="block px-3 py-1.5 rounded hover:bg-green-50">Ekstrakulikuler</a>
+            <a href="{{ route('tenaga-pendidik') }}" class="block px-3 py-1.5 rounded hover:bg-green-50">Tenaga Pendidik</a>
         </div>
       </details>
 
@@ -185,15 +194,20 @@
           PMB
         </summary>
         <div class="pl-4 pt-1 pb-2 space-y-1">
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="#">Info Pendaftaran</a>
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="#">Biaya &amp; Beasiswa</a>
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="#">FAQ</a>
+          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('alur-pendaftaran') }}">Alur Pendaftaran</a>
+          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('syarat-pendaftaran') }}">Syarat Pendaftaran</a>
+          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('materi-seleksi') }}">Materi Tes Seleksi</a>
+          <a href="javascript:void(0)" class="block px-3 py-1.5 rounded hover:bg-green-50" @click="openBrosur = true">
+               Download Brosur
+          </a>          
+          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="/404">PBM Online</a>
+          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('faq') }}">FAQ</a>
         </div>
       </details>
 
-      <a class="block px-3 py-2 rounded-md hover:bg-green-50" href="#">Galeri</a>
-      <a class="block px-3 py-2 rounded-md hover:bg-green-50" href="#">Berita</a>
-      <a class="block px-3 py-2 rounded-md hover:bg-green-50" href="#">Kontak</a>
+      <a class="block px-3 py-2 rounded-md hover:bg-green-50" href="{{ route('galery') }}">Galeri</a>
+      <a class="block px-3 py-2 rounded-md hover:bg-green-50" href="{{ route('berita') }}">Berita</a>
+      <a class="block px-3 py-2 rounded-md hover:bg-green-50" href="{{ route('kontak') }}">Kontak</a>
 
       <a href="#" class="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-brand-green px-4 py-2.5 text-white font-semibold shadow hover:bg-brand-dark">
         PENDAFTARAN

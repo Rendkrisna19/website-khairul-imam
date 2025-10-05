@@ -37,6 +37,48 @@ Route::get('/visi-misi-tujuan', function () {
 })->name('visi-misi-tujuan');
 
 
+//akademik
+Route::get('/kurikulum-sekolah', function () {
+    return view('kurikulum-sekolah.index');
+})->name('kurikulum-sekolah');
+Route::get('/program-sekolah', function () {
+    return view('program-sekolah.index');
+})->name('program-sekolah');
+Route::get('/ekstrakulikuler', function () {
+    return view('ekstrakulikuler.index');
+})->name('ekstrakulikuler');
+Route::get('/tenaga-pendidik', function () {
+    return view('tenaga-pendidik.index');
+})->name('tenaga-pendidik');
+
+//PMB
+Route::get('/alur-pendaftaran', function () {
+    return view('alur-pendaftaran.index');
+})->name('alur-pendaftaran');
+Route::get('/syarat-pendaftaran', function () {
+    return view('syarat-pendaftaran.index');
+})->name('syarat-pendaftaran');
+Route::get('/materi-seleksi', function () {
+    return view('materi-seleksi.index');
+})->name('materi-seleksi');
+Route::get('/faq', function () {
+    return view('faq.index');
+})->name('faq');
+Route::get('/faq', function () {
+    return view('faq.index');
+})->name('faq');
+
+
+//galery
+Route::get('/galery', function () {
+    return view('galery.index');
+})->name('galery');
+
+//berita
+Route::get('/berita', function () {
+    return view('berita.index');
+})->name('berita');
+
 //nout found{404}
 Route::get('/404', function () {
     abort(404);

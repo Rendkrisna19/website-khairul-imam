@@ -1,13 +1,14 @@
-<section id="news" class="py-16 bg-white">
+<section id="news" class="py-16 bg-white" data-aos="fade-up" data-aos-duration="1000">
   <div class="max-w-7xl mx-auto px-4">
-    <div class="flex items-center justify-between gap-4 mb-8">
+    <div class="flex items-center justify-between gap-4 mb-8" data-aos="fade-up" data-aos-delay="100">
       <div>
         <p class="text-sm uppercase tracking-wide text-brand-black/80">Blog & Artikel</p>
         <h2 class="text-3xl md:text-4xl font-extrabold text-brand-black">Artikel Terbaru</h2>
       </div>
 
       <a href="#"
-         class="hidden sm:inline-flex items-center gap-2 bg-brand-black text-white font-semibold px-5 py-3 rounded-full hover:opacity-95">
+         class="hidden sm:inline-flex items-center gap-2 bg-brand-black text-white font-semibold px-5 py-3 rounded-full hover:opacity-95"
+         data-aos="fade-left" data-aos-delay="200">
         Lihat Semua Berita
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
@@ -43,9 +44,10 @@
     @endphp
 
     <div class="grid md:grid-cols-3 gap-8">
-      @foreach ($posts as $p)
+      @foreach ($posts as $index => $p)
         <a href="{{ $p['url'] }}"
-           class="group block border border-green-100 hover:border-green-200 rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-md transition-all">
+           class="group block border border-green-100 hover:border-green-200 rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-md transition-all"
+           data-aos="fade-up" data-aos-delay="{{ 150 * $index }}">
           <div class="relative">
             <img src="{{ asset($p['img']) }}" alt="{{ $p['title'] }}"
                  class="w-full h-64 object-cover group-hover:brightness-105 transition">
@@ -78,8 +80,8 @@
     </div>
 
     {{-- tombol lihat semua di mobile --}}
-    <div class="sm:hidden text-center mt-8">
-      <a href="#" class="inline-flex items-center gap-2 bg-brand-black text-white font-semibold px-5 py-3 rounded-full">
+    <div class="sm:hidden text-center mt-8" data-aos="fade-up" data-aos-delay="300">
+      <a href="#" class="inline-flex items-center gap-2 bg-brand-black text-white font-semibold px-5 py-3 rounded-full hover:opacity-95 transition">
         Lihat Semua Berita
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>

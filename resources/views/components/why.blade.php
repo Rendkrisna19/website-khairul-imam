@@ -7,8 +7,9 @@
 
   <div class="relative max-w-7xl mx-auto px-4 py-16 md:py-20">
     <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+
       {{-- KIRI: Judul + alasan --}}
-      <div class="text-white">
+      <div class="text-white" data-aos="fade-right" data-aos-duration="1000">
         <p class="text-sm uppercase tracking-widest font-semibold text-brand-yellow">
           Mengapa Memilih Kami?
         </p>
@@ -18,7 +19,7 @@
 
         <ul class="mt-8 space-y-6">
           {{-- item --}}
-          <li class="flex items-start gap-4">
+          <li class="flex items-start gap-4" data-aos="fade-up" data-aos-delay="100">
             <span class="shrink-0 grid place-items-center w-8 h-8 rounded-full
                          bg-brand-black ring-2 ring-white/10">
               {{-- check icon kuning --}}
@@ -35,7 +36,7 @@
             </div>
           </li>
 
-          <li class="flex items-start gap-4">
+          <li class="flex items-start gap-4" data-aos="fade-up" data-aos-delay="250">
             <span class="shrink-0 grid place-items-center w-8 h-8 rounded-full
                          bg-brand-black ring-2 ring-white/10">
               <svg class="w-5 h-5 text-brand-yellow" viewBox="0 0 24 24" fill="currentColor">
@@ -51,7 +52,7 @@
             </div>
           </li>
 
-          <li class="flex items-start gap-4">
+          <li class="flex items-start gap-4" data-aos="fade-up" data-aos-delay="400">
             <span class="shrink-0 grid place-items-center w-8 h-8 rounded-full
                          bg-brand-black ring-2 ring-white/10">
               <svg class="w-5 h-5 text-brand-yellow" viewBox="0 0 24 24" fill="currentColor">
@@ -68,7 +69,7 @@
           </li>
         </ul>
 
-        <div class="mt-8">
+        <div class="mt-8" data-aos="fade-up" data-aos-delay="550">
           <a href="{{ url('/pmb/info') }}"
              class="inline-flex items-center gap-2 bg-brand-black text-white px-6 py-3 rounded-full
                     font-semibold shadow hover:opacity-95 focus:outline-none">
@@ -81,7 +82,7 @@
       </div>
 
       {{-- KANAN: gambar brosur --}}
-      <div class="relative">
+      <div class="relative" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="300">
         <div class="bg-white/90 rounded-xl shadow-2xl ring-1 ring-black/5 p-3 md:p-4">
           <img
             src="{{ asset('images/bowsur.png') }}"  {{-- ganti sesuai file brosurmu --}}
@@ -90,7 +91,7 @@
         </div>
 
         {{-- aksen pita kuning di pojok kanan-atas --}}
-        <div class="hidden md:block absolute -top-3 -right-3">
+        <div class="hidden md:block absolute -top-3 -right-3" data-aos="fade-down" data-aos-delay="600">
           <span class="inline-block bg-brand-yellow text-brand-black text-xs font-bold px-3 py-1
                         rounded-full shadow">Admission</span>
         </div>

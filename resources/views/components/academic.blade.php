@@ -1,7 +1,7 @@
 <section id="academic" class="py-20 bg-gradient-to-b from-white to-green-50">
-  <div class="max-w-7xl mx-auto px-4">
+  <div class="max-w-7xl mx-auto px-4" data-aos="fade-up" data-aos-duration="800">
     {{-- Judul --}}
-    <div class="text-center mb-12">
+    <div class="text-center mb-12" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">
       <p class="text-sm uppercase font-semibold text-brand-green tracking-wide">AKADEMIK</p>
       <h2 class="text-3xl md:text-4xl font-bold text-brand-black mt-2">
         Khairul Imam Islamic School
@@ -21,14 +21,18 @@
         ];
       @endphp
 
-      @foreach ($cards as $card)
+      @foreach ($cards as $index => $card)
       <article
-        class="relative overflow-hidden shadow-lg group cursor-pointer transition-all duration-500 bg-black/90">
+        data-aos="zoom-in-up"
+        data-aos-delay="{{ 150 * $index }}"
+        data-aos-duration="700"
+        class="relative overflow-hidden shadow-lg group cursor-pointer transition-all duration-500 bg-black/90 rounded-lg">
+        
         {{-- Gambar --}}
         <img
           src="{{ asset($card['img']) }}"
           alt="{{ $card['title'] }}"
-          class="w-full h-64 object-cover group-hover:brightness-110 transition-all duration-700">
+          class="w-full h-64 object-cover group-hover:brightness-110 transition-all duration-700 rounded-t-lg">
 
         {{-- Overlay hitam --}}
         <div
