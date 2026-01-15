@@ -56,15 +56,15 @@
       <ul class="space-y-3 text-gray-200" data-aos="fade-up" data-aos-delay="240">
         <li class="flex items-center gap-2">
           <i data-lucide="map-pin" class="text-brand-yellow w-5 h-5"></i>
-          Jl. Contoh No.123, Medan, Sumatera Utara
+         Jl. Stm Ujung/suka Teguh Medan, Kota Medan
         </li>
         <li class="flex items-center gap-2">
           <i data-lucide="phone" class="text-brand-yellow w-5 h-5"></i>
-          +62 812-3456-7890
+          0617873038
         </li>
         <li class="flex items-center gap-2">
           <i data-lucide="mail" class="text-brand-yellow w-5 h-5"></i>
-          info@khairulimam.sch.id
+          smasit.khairulimam2011@gmail.com
         </li>
       </ul>
     </div>

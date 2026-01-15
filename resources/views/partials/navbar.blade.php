@@ -4,15 +4,15 @@
     <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
       <span class="inline-flex items-center gap-1.5">
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a8 8 0 018 8c0 5.25-8 12-8 12S4 15.25 4 10a8 8 0 018-8zm0 10a2 2 0 100-4 2 2 0 000 4z"/></svg>
-        Jl. Contoh Alamat Sekolah No. 36, Jakarta Selatan
+        Jl. Stm Ujung/suka Teguh Medan, Kota Medan
       </span>
       <a href="tel:02178836327" class="inline-flex items-center gap-1.5 hover:underline">
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.9 15.9 0 006.6 6.6l2.2-2.2c.3-.3.8-.4 1.2-.3l3.5 1.2c.5.2.9.7.9 1.2V20a2 2 0 01-2 2C9.4 22 2 14.6 2 5a2 2 0 012-2h2.7c.6 0 1.1.4 1.2.9l1.2 3.5c.1.4 0 .9-.3 1.2l-2.2 2.2z"/></svg>
-        021-78836327
+        0617873038
       </a>
       <a href="mailto:info@sekolah.sch.id" class="inline-flex items-center gap-1.5 hover:underline">
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 00-2 2v1l10 6 10-6V6a2 2 0 00-2-2zm0 6.7l-8 4.8-8-4.8V18a2 2 0 002 2h12a2 2 0 002-2v-7.3z"/></svg>
-        info@sekolah.sch.id
+        smasit.khairulimam2011@gmail.com
       </a>
     </div>
     <div class="hidden sm:flex items-center gap-2">
@@ -58,44 +58,93 @@
             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div x-show="open" x-transition.origin.top.left @mouseenter="open=true" @mouseleave="open=false" class="{{ $dropWrap }}">
-            <a href="{{ route('kepala-sekolah.index') }}" class="{{ $dropItem }}">Sambutan Kepala Sekolah</a>
-            <a href="{{ route('visi-misi-dan-skl.index') }}" class="{{ $dropItem }}">Visi Misi dan Standar Kompetensi</a>
+            <a href="{{ route('kepala-sekolah.index') }}" class="{{ $dropItem }}">Sambutan</a>
+            <a href="{{ route('visi-misi-dan-skl.index') }}" class="{{ $dropItem }}">Visi Misi Yayasan Khairul Imam</a>
             <a href="{{ route('fasilitas') }}" class="{{ $dropItem }}">Fasilitas</a>
             <a href="{{ route('mengapa') }}" class="{{ $dropItem }}">Mengapa Memilih Khairul Imam</a>
-            <a href="{{ route('kontak') }}" class="{{ $dropItem }}">Kontak Admin</a>
+            <a href="{{ route('sejarah') }}" class="{{ $dropItem }}">Sejarah</a>
+            <a href="/404" class="{{ $dropItem }}">Struktur Yayasan</a>
           </div>  
         </div>
 
         {{-- Profil --}}
-        <div x-data="{open:false}" class="relative">
-          <button @mouseenter="open=true" @mouseleave="open=false" @click="open=!open" class="{{ $linkBase }} inline-flex items-center gap-1">
-            Profil
-            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-          </button>
-          <div x-show="open" x-transition.origin.top.left @mouseenter="open=true" @mouseleave="open=false" class="{{ $dropWrap }}">
-            <a href="{{ route('penasihat.sekolah') }}" class="{{ $dropItem }}">Penasehat Sekolah</a>
-            <a href="{{ route('sambutan-ketua-yayasan') }}" class="{{ $dropItem }}">Sambutan ketua yayasan</a>
-            <a href="{{ route('visi-misi-tujuan') }}" class="{{ $dropItem }}">Visi, Misi dan Tujuan</a>
-            <a href="/404" class="{{ $dropItem }}">Penjelasan Identitas Logo</a>
-            <a href="/404" class="{{ $dropItem }}">Struktur Organisasi</a>
-            <a href="{{ route('fasilitas') }}" class="{{ $dropItem }}">Fasilitas</a>
-            <a href="/404" class="{{ $dropItem }}">Virtual Tour</a>
-          </div>
+        <div x-data="{ open: false }" class="relative">
+            <button @mouseenter="open = true" @mouseleave="open = false" @click="open = !open" class="{{ $linkBase }} inline-flex items-center gap-1">
+                Profil
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div x-show="open" x-transition.origin.top.left @mouseenter="open = true" @mouseleave="open = false" class="{{ $dropWrap }}" style="display: none;">
+                
+                {{-- 1. Loop untuk Sekolah (RA-SMA) - Tetap 3 Menu --}}
+                @foreach(['RA-TPA-MDTA' => 'ra', 'TK' => 'tk', 'SD' => 'sd', 'SMP' => 'smp', 'SMA' => 'sma'] as $label => $slug)
+                <div x-data="{ subOpen: false }" class="relative">
+                    <div @mouseenter="subOpen = true" @mouseleave="subOpen = false" class="{{ $dropItem }} flex justify-between items-center cursor-pointer">
+                        <span>{{ $label }}</span> 
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                    </div>
+                    <div x-show="subOpen" x-transition.origin.top.left @mouseenter="subOpen = true" @mouseleave="subOpen = false" class="{{ $dropWrap }} !absolute !left-full !top-0 !mt-0 ml-1" style="display: none;">
+                        <a href="{{ route('profile.'.$slug.'.sambutan') }}" class="{{ $dropItem }}">Sambutan Kepala Sekolah</a>
+                        <a href="{{ route('profile.'.$slug.'.struktur') }}" class="{{ $dropItem }}">Struktur Unit</a>
+                        <a href="{{ route('profile.'.$slug.'.visi-misi') }}" class="{{ $dropItem }}">Visi Misi</a>
+                    </div>
+                </div>
+                @endforeach
+
+                {{-- 2. Menu Khusus Pegawai - Hanya 2 Menu --}}
+                <div x-data="{ subOpen: false }" class="relative">
+                    <div @mouseenter="subOpen = true" @mouseleave="subOpen = false" class="{{ $dropItem }} flex justify-between items-center cursor-pointer">
+                        <span>Pegawai</span> 
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                    </div>
+                    <div x-show="subOpen" x-transition.origin.top.left @mouseenter="subOpen = true" @mouseleave="subOpen = false" class="{{ $dropWrap }} !absolute !left-full !top-0 !mt-0 ml-1" style="display: none;">
+                        {{-- HANYA 2 MENU DI SINI --}}
+                        <a href="{{ route('profile.pegawai.struktur') }}" class="{{ $dropItem }}">Struktur Unit</a>
+                        <a href="{{ route('profile.pegawai.visi-misi') }}" class="{{ $dropItem }}">Visi Misi Pegawai</a>
+                    </div>
+                </div>
+
+            </div>
         </div>
 
         {{-- Akademik --}}
-        <div x-data="{open:false}" class="relative">
-          <button @mouseenter="open=true" @mouseleave="open=false" @click="open=!open" class="{{ $linkBase }} inline-flex items-center gap-1">
-            Akademik
-            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-          </button>
-          <div x-show="open" x-transition.origin.top.left @mouseenter="open=true" @mouseleave="open=false" class="{{ $dropWrap }}">
-            <a href="/404" class="{{ $dropItem }}">Kalender Akademik</a>
-            <a href="{{ route('kurikulum-sekolah') }}" class="{{ $dropItem }}">Kurikulum Sekolah</a>
-            <a href="{{ route('program-sekolah') }}" class="{{ $dropItem }}">Program Sekolah</a>
-            <a href="{{ route('ekstrakulikuler') }}" class="{{ $dropItem }}">Ekstrakulikuler</a>
-            <a href="{{ route('tenaga-pendidik') }}" class="{{ $dropItem }}">Tenaga Pendidik</a>
-          </div>
+        <div x-data="{ open: false }" class="relative">
+            <button @mouseenter="open = true" @mouseleave="open = false" @click="open = !open" class="{{ $linkBase }} inline-flex items-center gap-1">
+                Akademik
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div x-show="open" x-transition.origin.top.left @mouseenter="open = true" @mouseleave="open = false" class="{{ $dropWrap }}" style="display: none;">
+                
+                {{-- Kalender Akademik --}}
+                <div x-data="{ subOpen: false }" class="relative">
+                    <div @mouseenter="subOpen = true" @mouseleave="subOpen = false" class="{{ $dropItem }} flex justify-between items-center cursor-pointer">
+                        <span>Kalender Akademik</span>
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                    </div>
+                    <div x-show="subOpen" x-transition.origin.top.left @mouseenter="subOpen = true" @mouseleave="subOpen = false" class="{{ $dropWrap }} !absolute !left-full !top-0 !mt-0 ml-1" style="display: none;">
+                        @foreach(['ra', 'tk', 'sd', 'smp', 'sma'] as $slug)
+                            <a href="{{ route('akademik.kalender.'.$slug) }}" class="{{ $dropItem }} uppercase">{{ $slug }}</a>
+                        @endforeach
+                    </div>
+                </div>
+
+                <a href="{{ route('kurikulum-sekolah') }}" class="{{ $dropItem }}">Kurikulum Sekolah</a>
+
+                {{-- Program Sekolah --}}
+                <div x-data="{ subOpen: false }" class="relative">
+                    <div @mouseenter="subOpen = true" @mouseleave="subOpen = false" class="{{ $dropItem }} flex justify-between items-center cursor-pointer">
+                        <span>Program Sekolah</span>
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                    </div>
+                    <div x-show="subOpen" x-transition.origin.top.left @mouseenter="subOpen = true" @mouseleave="subOpen = false" class="{{ $dropWrap }} !absolute !left-full !top-0 !mt-0 ml-1" style="display: none;">
+                        @foreach(['ra', 'tk', 'sd', 'smp', 'sma'] as $slug)
+                            <a href="{{ route('akademik.program.'.$slug) }}" class="{{ $dropItem }} uppercase">{{ $slug }}</a>
+                        @endforeach
+                    </div>
+                </div>
+
+                <a href="{{ route('ekstrakulikuler') }}" class="{{ $dropItem }}">Ekstrakulikuler</a>
+                <a href="{{ route('prestasi-akademik') }}" class="{{ $dropItem }}">Prestasi Akademik</a>
+            </div>
         </div>
 
         {{-- PMB --}}
@@ -105,16 +154,15 @@
             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div x-show="open" x-transition.origin.top.left @mouseenter="open=true" @mouseleave="open=false" class="{{ $dropWrap }}">
-            <div class="pl-4 pt-1 pb-2 space-y-1">
-          <a class="{{ $dropItem }}" href="{{ route('alur-pendaftaran') }}">Alur Pendaftaran</a>
-          <a class="{{ $dropItem }}" href="{{ route('syarat-pendaftaran') }}">Syarat Pendaftaran</a>
-          <a class="{{ $dropItem }}" href="{{ route('materi-seleksi') }}">Materi Tes Seleksi</a>
-          <a href="javascript:void(0)" class="{{ $dropItem }}" @click="openBrosur = true">
-               Download Brosur
-          </a>
-          <a class="{{ $dropItem }}" href="/404">PBM Online</a>
-          <a class="{{ $dropItem }}" href="{{ route('faq') }}">FAQ</a>
-        </div>
+            <a class="{{ $dropItem }}" href="{{ route('alur-pendaftaran') }}">Alur Pendaftaran</a>
+            <a class="{{ $dropItem }}" href="{{ route('syarat-pendaftaran') }}">Syarat Pendaftaran</a>
+            <a class="{{ $dropItem }}" href="{{ route('materi-seleksi') }}">Materi Tes Seleksi</a>
+            <a href="{{ route('pmb.biaya') }}" class="{{ $dropItem }}">
+            Biaya Pendaftaran
+        </a>
+            <a href="javascript:void(0)" class="{{ $dropItem }}" @click="openBrosur = true">Download Brosur</a>
+            <a class="{{ $dropItem }}" href="/404">PBM Online</a>
+            <a class="{{ $dropItem }}" href="{{ route('faq') }}">FAQ</a>
           </div>
         </div>
 
@@ -141,77 +189,143 @@
     </div>
   </div>
 
-  {{-- ========= MOBILE MENU (ini yang belum ada) ========= --}}
-  <div x-show="mobileOpen" x-transition.origin.top class="lg:hidden border-t border-green-100 bg-white">
+  {{-- ========= MOBILE MENU (FULL FIX) ========= --}}
+  <div x-show="mobileOpen" 
+       x-transition:enter="transition ease-out duration-200"
+       x-transition:enter-start="opacity-0 -translate-y-2"
+       x-transition:enter-end="opacity-100 translate-y-0"
+       class="lg:hidden border-t border-green-100 bg-white shadow-lg max-h-[80vh] overflow-y-auto">
+    
     <div class="px-4 py-3 space-y-1">
-      {{-- Beranda (dropdown mobile) --}}
-      <details class="px-1" @toggle.stop>
-        <summary class="cursor-pointer px-2 py-2 rounded-md hover:bg-green-50 font-medium text-brand-green">
+      
+      {{-- 1. Beranda --}}
+      <div x-data="{ open: false }">
+        <button @click="open = !open" class="w-full flex justify-between items-center px-3 py-2 rounded-md hover:bg-green-50 font-medium text-brand-green text-left">
           Beranda
-        </summary>
-        <div class="pl-4 pt-1 pb-2 space-y-1">
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('kepala-sekolah.index') }}">Sambutan Kepala Sekolah</a>
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('visi-misi-dan-skl.index') }}">Visi Misi dan Standar Kompetensi</a>
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('fasilitas') }}">Fasilitas</a>
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('mengapa') }}">Mengapa Memilih Khairul Imam</a>
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('kontak') }}">Kontak Admin</a>
+          <svg :class="{'rotate-180': open}" class="w-4 h-4 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div x-show="open" class="pl-4 space-y-1 bg-gray-50/50 rounded-b-md pb-2">
+            <a class="block px-3 py-2 text-sm rounded hover:bg-green-50 text-gray-600" href="{{ route('kepala-sekolah.index') }}">Sambutan</a>
+            <a class="block px-3 py-2 text-sm rounded hover:bg-green-50 text-gray-600" href="{{ route('visi-misi-dan-skl.index') }}">Visi Misi Yayasan</a>
+            <a class="block px-3 py-2 text-sm rounded hover:bg-green-50 text-gray-600" href="{{ route('fasilitas') }}">Fasilitas</a>
+            <a class="block px-3 py-2 text-sm rounded hover:bg-green-50 text-gray-600" href="{{ route('mengapa') }}">Mengapa Memilih Kami</a>
+            <a class="block px-3 py-2 text-sm rounded hover:bg-green-50 text-gray-600" href="{{ route('sejarah') }}">Sejarah</a>
+            <a class="block px-3 py-2 text-sm rounded hover:bg-green-50 text-gray-600" href="/404">Struktur Yayasan</a>
         </div>
-      </details>
+      </div>
 
-      {{-- Profil --}}
-      <details class="px-1" @toggle.stop>
-        <summary class="cursor-pointer px-2 py-2 rounded-md hover:bg-green-50 font-medium text-brand-green">
+      {{-- 2. Profil (Nested Menu) --}}
+      <div x-data="{ open: false }">
+        <button @click="open = !open" class="w-full flex justify-between items-center px-3 py-2 rounded-md hover:bg-green-50 font-medium text-brand-green text-left">
           Profil
-        </summary>
-        <div class="pl-4 pt-1 pb-2 space-y-1">
-          <a href="{{ route('penasihat.sekolah') }}" class="block px-3 py-1.5 rounded hover:bg-green-50">Penasehat Sekolah</a>
-            <a href="{{ route('sambutan-ketua-yayasan') }}" class="block px-3 py-1.5 rounded hover:bg-green-50">Sambutan ketua yayasan</a>
-            <a href="{{ route('visi-misi-tujuan') }}" class="block px-3 py-1.5 rounded hover:bg-green-50">Visi, Misi dan Tujuan</a>
-            <a href="/404" class="block px-3 py-1.5 rounded hover:bg-green-50">Penjelasan Identitas Logo</a>
-            <a href="/404" class="block px-3 py-1.5 rounded hover:bg-green-50">Struktur Organisasi</a>
-            <a href="{{ route('fasilitas') }}" class="block px-3 py-1.5 rounded hover:bg-green-50">Fasilitas</a>
-            <a href="/404" class="block px-3 py-1.5 rounded hover:bg-green-50">Virtual Tour</a>
-        </div>
-      </details>
+          <svg :class="{'rotate-180': open}" class="w-4 h-4 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        
+        <div x-show="open" class="pl-4 space-y-1 bg-gray-50/50 rounded-b-md pb-2">
+            
+            {{-- Loop untuk Sekolah (RA-SMA) --}}
+            @foreach(['RA-TPA-MDTA' => 'ra', 'TK' => 'tk', 'SD' => 'sd', 'SMP' => 'smp', 'SMA' => 'sma'] as $label => $slug)
+            <div x-data="{ subOpen: false }" class="border-l-2 border-green-100 ml-2">
+                <button @click="subOpen = !subOpen" class="w-full flex justify-between items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-brand-green text-left">
+                   <span>{{ $label }}</span>
+                   <svg :class="{'rotate-180': subOpen}" class="w-3 h-3 transition-transform text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div x-show="subOpen" class="pl-3 pb-1">
+                    <a href="{{ route('profile.'.$slug.'.sambutan') }}" class="block px-3 py-1.5 text-sm text-gray-500 hover:text-brand-green">Sambutan</a>
+                    <a href="{{ route('profile.'.$slug.'.struktur') }}" class="block px-3 py-1.5 text-sm text-gray-500 hover:text-brand-green">Struktur</a>
+                    <a href="{{ route('profile.'.$slug.'.visi-misi') }}" class="block px-3 py-1.5 text-sm text-gray-500 hover:text-brand-green">Visi Misi</a>
+                </div>
+            </div>
+            @endforeach
 
-      {{-- Akademik --}}
-      <details class="px-1" @toggle.stop>
-        <summary class="cursor-pointer px-2 py-2 rounded-md hover:bg-green-50 font-medium text-brand-green">
+            {{-- Menu Khusus Pegawai (Manual Add) --}}
+            <div x-data="{ subOpen: false }" class="border-l-2 border-green-100 ml-2">
+                <button @click="subOpen = !subOpen" class="w-full flex justify-between items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-brand-green text-left">
+                   <span>Pegawai</span>
+                   <svg :class="{'rotate-180': subOpen}" class="w-3 h-3 transition-transform text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div x-show="subOpen" class="pl-3 pb-1">
+                    {{-- HANYA 2 MENU DI SINI --}}
+                    <a href="{{ route('profile.pegawai.struktur') }}" class="block px-3 py-1.5 text-sm text-gray-500 hover:text-brand-green">Struktur Unit</a>
+                    <a href="{{ route('profile.pegawai.visi-misi') }}" class="block px-3 py-1.5 text-sm text-gray-500 hover:text-brand-green">Visi Misi Pegawai</a>
+                </div>
+            </div>
+
+        </div>
+      </div>
+
+      {{-- 3. Akademik (Nested Menu) --}}
+      <div x-data="{ open: false }">
+        <button @click="open = !open" class="w-full flex justify-between items-center px-3 py-2 rounded-md hover:bg-green-50 font-medium text-brand-green text-left">
           Akademik
-        </summary>
-        <div class="pl-4 pt-1 pb-2 space-y-1">
-         <a href="/404" class="block px-3 py-1.5 rounded hover:bg-green-50">Kalender Akademik</a>
-            <a href="{{ route('kurikulum-sekolah') }}" class="block px-3 py-1.5 rounded hover:bg-green-50">Kurikulum Sekolah</a>
-            <a href="{{ route('program-sekolah') }}" class="block px-3 py-1.5 rounded hover:bg-green-50">Program Sekolah</a>
-            <a href="{{ route('ekstrakulikuler') }}" class="block px-3 py-1.5 rounded hover:bg-green-50">Ekstrakulikuler</a>
-            <a href="{{ route('tenaga-pendidik') }}" class="block px-3 py-1.5 rounded hover:bg-green-50">Tenaga Pendidik</a>
-        </div>
-      </details>
+          <svg :class="{'rotate-180': open}" class="w-4 h-4 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </button>
 
-      {{-- PMB --}}
-      <details class="px-1" @toggle.stop>
-        <summary class="cursor-pointer px-2 py-2 rounded-md hover:bg-green-50 font-medium text-brand-green">
+        <div x-show="open" class="pl-4 space-y-1 bg-gray-50/50 rounded-b-md pb-2">
+            
+            {{-- Kalender --}}
+            <div x-data="{ subOpen: false }" class="border-l-2 border-green-100 ml-2">
+                <button @click="subOpen = !subOpen" class="w-full flex justify-between items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-brand-green text-left">
+                   <span>Kalender Akademik</span>
+                   <svg :class="{'rotate-180': subOpen}" class="w-3 h-3 transition-transform text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div x-show="subOpen" class="pl-3 pb-1 grid grid-cols-2 gap-1">
+                    @foreach(['ra', 'tk', 'sd', 'smp', 'sma'] as $slug)
+                    <a href="{{ route('akademik.kalender.'.$slug) }}" class="block px-2 py-1.5 text-sm text-gray-500 hover:text-brand-green uppercase text-center bg-white rounded border border-gray-100">{{ $slug }}</a>
+                    @endforeach
+                </div>
+            </div>
+
+            <a href="{{ route('kurikulum-sekolah') }}" class="block px-5 py-2 text-sm font-medium text-gray-700 hover:text-brand-green">Kurikulum Sekolah</a>
+
+            {{-- Program --}}
+            <div x-data="{ subOpen: false }" class="border-l-2 border-green-100 ml-2">
+                <button @click="subOpen = !subOpen" class="w-full flex justify-between items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-brand-green text-left">
+                   <span>Program Sekolah</span>
+                   <svg :class="{'rotate-180': subOpen}" class="w-3 h-3 transition-transform text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div x-show="subOpen" class="pl-3 pb-1 grid grid-cols-2 gap-1">
+                    @foreach(['ra', 'tk', 'sd', 'smp', 'sma'] as $slug)
+                    <a href="{{ route('akademik.program.'.$slug) }}" class="block px-2 py-1.5 text-sm text-gray-500 hover:text-brand-green uppercase text-center bg-white rounded border border-gray-100">{{ $slug }}</a>
+                    @endforeach
+                </div>
+            </div>
+
+            <a href="{{ route('ekstrakulikuler') }}" class="block px-5 py-2 text-sm font-medium text-gray-700 hover:text-brand-green">Ekstrakulikuler</a>
+            <a href="{{ route('prestasi-akademik') }}" class="block px-5 py-2 text-sm font-medium text-gray-700 hover:text-brand-green">Prestasi Akademik</a>
+        </div>
+      </div>
+
+      {{-- 4. PMB --}}
+      <div x-data="{ open: false }">
+        <button @click="open = !open" class="w-full flex justify-between items-center px-3 py-2 rounded-md hover:bg-green-50 font-medium text-brand-green text-left">
           PMB
-        </summary>
-        <div class="pl-4 pt-1 pb-2 space-y-1">
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('alur-pendaftaran') }}">Alur Pendaftaran</a>
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('syarat-pendaftaran') }}">Syarat Pendaftaran</a>
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('materi-seleksi') }}">Materi Tes Seleksi</a>
-          <a href="javascript:void(0)" class="block px-3 py-1.5 rounded hover:bg-green-50" @click="openBrosur = true">
-               Download Brosur
-          </a>          
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="/404">PBM Online</a>
-          <a class="block px-3 py-1.5 rounded hover:bg-green-50" href="{{ route('faq') }}">FAQ</a>
+          <svg :class="{'rotate-180': open}" class="w-4 h-4 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div x-show="open" class="pl-4 space-y-1 bg-gray-50/50 rounded-b-md pb-2">
+            <a class="block px-3 py-2 text-sm rounded hover:bg-green-50 text-gray-600" href="{{ route('alur-pendaftaran') }}">Alur Pendaftaran</a>
+            <a class="block px-3 py-2 text-sm rounded hover:bg-green-50 text-gray-600" href="{{ route('syarat-pendaftaran') }}">Syarat Pendaftaran</a>
+            <a class="block px-3 py-2 text-sm rounded hover:bg-green-50 text-gray-600" href="{{ route('materi-seleksi') }}">Materi Tes Seleksi</a>
+            <a href="{{ route('pmb.biaya') }}" class="block px-4 py-2 hover:bg-green-50 font-semibold text-green-700">
+            Biaya Pendaftaran
+        </a>
+            <a href="javascript:void(0)" class="block px-3 py-2 text-sm rounded hover:bg-green-50 text-gray-600" @click="openBrosur = true">Download Brosur</a>
+            <a class="block px-3 py-2 text-sm rounded hover:bg-green-50 text-gray-600" href="/404">PBM Online</a>
+            <a class="block px-3 py-2 text-sm rounded hover:bg-green-50 text-gray-600" href="{{ route('faq') }}">FAQ</a>
         </div>
-      </details>
+      </div>
 
-      <a class="block px-3 py-2 rounded-md hover:bg-green-50" href="{{ route('galery') }}">Galeri</a>
-      <a class="block px-3 py-2 rounded-md hover:bg-green-50" href="{{ route('berita') }}">Berita</a>
-      <a class="block px-3 py-2 rounded-md hover:bg-green-50" href="{{ route('kontak') }}">Kontak</a>
+      {{-- Static Links --}}
+      <a class="block px-3 py-2 rounded-md hover:bg-green-50 font-medium text-brand-green" href="{{ route('galery') }}">Galeri</a>
+      <a class="block px-3 py-2 rounded-md hover:bg-green-50 font-medium text-brand-green" href="{{ route('berita') }}">Berita</a>
+      <a class="block px-3 py-2 rounded-md hover:bg-green-50 font-medium text-brand-green" href="{{ route('kontak') }}">Kontak</a>
 
-      <a href="#" class="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-brand-green px-4 py-2.5 text-white font-semibold shadow hover:bg-brand-dark">
-        PENDAFTARAN
-      </a>
+      {{-- CTA Button --}}
+      <div class="pt-2">
+          <a href="#" class="flex w-full items-center justify-center gap-2 rounded-lg bg-brand-green px-4 py-3 text-white font-semibold shadow hover:bg-brand-dark transition">
+            PENDAFTARAN ONLINE
+          </a>
+      </div>
     </div>
   </div>
 </header>

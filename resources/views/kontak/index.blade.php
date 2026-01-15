@@ -24,7 +24,7 @@
         </div>
         <h4 class="font-semibold text-[#0B0F0E]">Lokasi Sekolah</h4>
         <p class="text-sm mt-1 text-gray-600">
-          Jl. Lenteng Agung Barat No. 35, Jagakarsa,<br> Jakarta Selatan
+         Jl. Stm Ujung/suka Teguh Medan,<br> Kota Medan
         </p>
       </div>
 
@@ -36,7 +36,7 @@
         </div>
         <h4 class="font-semibold text-[#0B0F0E]">Alamat Email</h4>
         <a href="mailto:khairulimamschool@gmail.com" class="text-sm mt-1 text-[#064E2E] hover:underline">
-          khairulimamschool@gmail.com
+          smasit.khairulimam2011@gmail.com
         </a>
       </div>
 
@@ -47,8 +47,8 @@
           <i data-lucide="phone" class="w-6 h-6"></i>
         </div>
         <h4 class="font-semibold text-[#0B0F0E]">No. Telepon</h4>
-        <a href="tel:085133372025" class="text-sm mt-1 text-[#064E2E] hover:underline">
-          085133372025
+        <a href="tel: 0617873038" class="text-sm mt-1 text-[#064E2E] hover:underline">
+          0617873038
         </a>
       </div>
     </div>
@@ -122,10 +122,11 @@
   {{-- MAPS FULL WIDTH --}}
   <section class="w-full">
     <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.3262437742684!2d106.83028017499115!3d-6.219448360928842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f179b1e8b8ad%3A0x8a777b3a312d5d58!2sThayba%20Islamic%20School!5e0!3m2!1sen!2sid!4v1700000000000"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3982.234351036509!2d98.68753874496119!3d3.5332809415442097!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30313a9b30c421cb%3A0xb8d2c03484c45e9!2sSekolah%20Islam%20Terpadu%20Khairul%20Imam!5e0!3m2!1sid!2sid!4v1763720695724!5m2!1sid!2sid"
         width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy">
     </iframe>
   </section>
+
 
   @include('components.footer')
 

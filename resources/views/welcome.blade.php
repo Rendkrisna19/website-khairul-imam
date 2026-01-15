@@ -9,7 +9,7 @@
 @include('components.contact')
 @include('components.advisors')
 @include('components.video-section')
-@include('components.news-latest')
+@include('components.news-latest', ['posts' => $posts])
 @include('components.footer')
 @include('components.fab')
 @endsection

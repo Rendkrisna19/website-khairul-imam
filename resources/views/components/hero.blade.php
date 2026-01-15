@@ -2,13 +2,13 @@
 <section id="hero" class="relative w-full h-[85vh] overflow-hidden">
   {{-- Slideshow background --}}
   <div class="absolute inset-0">
-    <img src="{{ asset('images/images2.png') }}"
+    <img src="{{ asset('images/gedung 4.jpg') }}"
          class="absolute inset-0 w-full h-full object-cover fade"
          id="slide1" alt="Slide 1">
-    <img src="{{ asset('images/images2.png') }}"
+    <img src="{{ asset('images/gedung 1.jpg') }}"
          class="absolute inset-0 w-full h-full object-cover fade opacity-0"
          id="slide2" alt="Slide 2">
-    <img src="{{ asset('images/images3.png') }}"
+    <img src="{{ asset('images/gedung 2.jpg') }}"
          class="absolute inset-0 w-full h-full object-cover fade opacity-0"
          id="slide3" alt="Slide 3">
   </div>
