@@ -81,7 +81,7 @@
                                      class="w-24 h-24 rounded-full border-4 border-teal-100 object-cover cursor-pointer hover:scale-110 transition-transform shadow-md">
                             </div>
                             {{-- TEKS KANAN --}}
-                            <div class="text-left">
+                            <div class="text-left">al
                                 <div class="bg-teal-600 text-white px-3 py-1 rounded-lg inline-block mb-2 shadow-sm">
                                     <p class="text-[10px] font-bold uppercase tracking-widest">Pengawas Umum</p>
                                 </div>

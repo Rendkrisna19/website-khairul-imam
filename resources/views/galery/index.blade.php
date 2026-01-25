@@ -34,8 +34,8 @@
         'sd' => [
             'label' => 'SD',
             'fotos' => array_merge(
-                generatePhotos('sd', 6), // Asumsi ada sd-1.jpg dst
-                ['LOMBA 17 AGUSTUS 7.jpg', 'pENYULUHAN KESEHATAN GIGI.jpg']
+                generatePhotos('sd', 21),
+               
             ),
             'videos' => []
         ],

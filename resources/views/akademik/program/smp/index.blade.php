@@ -7,7 +7,7 @@
 @section('content')
 
     {{-- HERO SECTION --}}
-    <section class="relative bg-cover bg-center py-24 md:py-32" style="background-image: url('{{ asset('images/hero/smp-hero.jpeg') }}');">
+    <section class="relative bg-cover bg-center py-24 md:py-32" style="background-image: url('{{ asset('images/profil-foto/bg-smp.jpg') }}');">
         {{-- Overlay Hijau Gelap --}}
         <div class="absolute inset-0 bg-green-900/90"></div>
         <div class="relative max-w-6xl mx-auto px-6 text-center text-white">
