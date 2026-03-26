@@ -24,7 +24,7 @@
             data-aos-duration="600"
           >
             <span class="block leading-tight text-sm md:text-base">
-              Sigit Ari Wibowo, S.Pd.
+              H. KHAIRUL IMAM, S.IKOM, M.IKOM
             </span>
             <span class="block text-xs md:text-sm font-normal opacity-90 -mt-0.5">
               Kepala Sekolah

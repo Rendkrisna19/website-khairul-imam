@@ -64,7 +64,7 @@
         </li>
         <li class="flex items-center gap-2">
           <i data-lucide="mail" class="text-brand-yellow w-5 h-5"></i>
-          smasit.khairulimam2011@gmail.com
+          yayasankhairulimam1@gmail.com
         </li>
       </ul>
     </div>

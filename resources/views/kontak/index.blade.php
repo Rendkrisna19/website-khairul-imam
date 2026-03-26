@@ -35,8 +35,8 @@
           <i data-lucide="mail" class="w-6 h-6"></i>
         </div>
         <h4 class="font-semibold text-[#0B0F0E]">Alamat Email</h4>
-        <a href="mailto:khairulimamschool@gmail.com" class="text-sm mt-1 text-[#064E2E] hover:underline">
-          smasit.khairulimam2011@gmail.com
+        <a href="mailto:yayasankhairulimam1@gmail.com" class="text-sm mt-1 text-[#064E2E] hover:underline">
+         yayasankhairulimam1@gmail.com
         </a>
       </div>
 

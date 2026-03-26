@@ -45,6 +45,15 @@
             'videos' => [
                 ['judul' => 'Penyeluhan kesehatan gigi', 'id' => '1BdJ5yeRY8qecsjvVhOi4kOUAHi3yLMAm'],
                 ['judul' => 'Sosialisasi Narkoba', 'id' => '12vihYSnfvhwCSDRHDEjrSrSMyxt9GTnR'],
+                ['judul' => 'Pratikum IPA', 'id' => '1FwOYBxRD4a7DsNvbynXhodpyXcLQXQ-i'],
+                ['judul' => 'Belajar Bola Voli Part 1', 'id' => '1F25jbP1gDhulr-0zOd6KqjNGIYMH9zX0'],
+                ['judul' => 'Belajar Bola Voli Part 2', 'id' => '1vv_H4uSrMt7QQdjj4phRuMNPGDAXbeDB'],
+                ['judul' => 'Belajar Tenis Meja Part 1', 'id' => '1pRHx9BO4tg4HeqGb70Sll2r3Z2Sg6Cwi'],
+                ['judul' => 'Belajar Tenis Meja Part 2', 'id' => '1HFQbOGerw-4wObN2qTAmPAyY9rhw6cZz'],
+                ['judul' => 'Kegiatan Belajar Dikelas ', 'id' => '174h737B4vWCZC_0B58jde9e5ndyilZ7N'],
+                ['judul' => 'Belajar membuat text berita  ', 'id' => '1WaytMBMd1M5c4O2YOV31CpI6LgBu-Zue'],
+                ['judul' => 'Pemilu Osis 2026/2027  ', 'id' => '1OVH7eMEy6eihSU9OYT1MbWRAsUIJKy4L'],
+
             ]
         ],
         'sma' => [

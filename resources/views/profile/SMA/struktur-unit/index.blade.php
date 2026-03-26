@@ -8,7 +8,7 @@
 
     {{-- Hero Section --}}
     <section class="relative w-full min-h-[500px] flex items-center justify-center bg-cover bg-center bg-no-repeat" 
-             style="background-image: url('{{ asset('images/profil-foto/bg-smp.jpg') }}');"> {{-- Menggunakan gambar yg sama dgn SMP sesuai request atau ganti ke bg-sma.jpg jika file ada --}}
+             style="background-image: url('{{ asset('images/profil-foto/bg-sma.jpg') }}');">
         
         <div class="absolute inset-0 bg-gradient-to-br from-green-900/90 to-emerald-800/85"></div>
         
@@ -41,14 +41,14 @@
                 </div>
             </div>
 
-            {{-- Level 1: Kepala Sekolah (Yayasan di code asli Anda ada di sini, saya perbesar) --}}
+            {{-- Level 1: Ketua Yayasan --}}
             <div class="flex justify-center mb-10" data-aos="fade-up" data-aos-delay="100">
-                <div class="relative w-full max-w-lg"> {{-- max-w diperlebar dikit --}}
+                <div class="relative w-full max-w-lg">
                     <div class="bg-gradient-to-br from-yellow-400 to-yellow-600 text-white p-6 rounded-2xl shadow-2xl border-4 border-white">
                         <div class="flex items-center space-x-6">
-                            {{-- FOTO YAYASAN (DIPERBESAR) --}}
+                            {{-- FOTO YAYASAN --}}
                             <div class="relative flex-shrink-0">
-                                <img src="{{ asset('images/smp/khairul.jpg') }}" 
+                                <img src="{{ asset('images/profil-foto/khairul.jpg') }}" 
                                      alt="H. Khairul Imam" 
                                      onclick="openModal(this.src, 'H. Khairul Imam', 'Ketua Yayasan')"
                                      class="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-white/40 shadow-lg object-cover bg-gray-200 cursor-pointer hover:scale-105 transition-transform">
@@ -72,7 +72,6 @@
                 {{-- Kepala Sekolah --}}
                 <div class="bg-gradient-to-br from-green-600 to-emerald-700 text-white p-5 rounded-2xl shadow-2xl border-4 border-white">
                     <div class="flex items-center space-x-5">
-                        {{-- FOTO KEPSEK (DIPERBESAR) --}}
                         <img src="{{ asset('images/profil-foto/winda.jpg') }}" 
                              onclick="openModal(this.src, 'Winda Sari Gultom, M.Pd., Gr', 'Kepala Sekolah')"
                              class="w-28 h-28 rounded-full border-4 border-white/30 object-cover bg-gray-200 cursor-pointer hover:scale-105 transition-transform">
@@ -88,7 +87,6 @@
                 {{-- Pengawas Umum --}}
                 <div class="bg-gradient-to-br from-emerald-500 to-emerald-700 text-white p-5 rounded-2xl shadow-2xl border-4 border-white">
                     <div class="flex items-center space-x-5">
-                        {{-- FOTO PENGAWAS (DIPERBESAR) --}}
                         <img src="{{ asset('images/profil-foto/miftah.jpg') }}" 
                              onclick="openModal(this.src, 'Miftah', 'Pengawas Umum')"
                              class="w-28 h-28 rounded-full border-4 border-white/30 object-cover bg-gray-200 cursor-pointer hover:scale-105 transition-transform">
@@ -108,7 +106,6 @@
                 {{-- Waka Kurikulum --}}
                 <div class="bg-white p-4 rounded-xl shadow-lg border-t-4 border-green-600 hover:shadow-xl transition-all">
                     <div class="flex items-center space-x-4">
-                        {{-- FOTO WAKA (DIPERBESAR) --}}
                         <img src="{{ asset('images/profil-foto/esty.jpg') }}" 
                              onclick="openModal(this.src, 'Esty Karisma Putri, S.Pd., Gr', 'Waka Kurikulum')"
                              class="w-24 h-24 rounded-full border-2 border-green-200 object-cover bg-gray-100 cursor-pointer hover:scale-105 transition-transform">
@@ -122,7 +119,6 @@
                 {{-- Waka Kesiswaan --}}
                 <div class="bg-white p-4 rounded-xl shadow-lg border-t-4 border-emerald-600 hover:shadow-xl transition-all">
                     <div class="flex items-center space-x-4">
-                        {{-- FOTO WAKA (DIPERBESAR) --}}
                         <img src="{{ asset('images/profil-foto/gumriadi.jpg') }}" 
                              onclick="openModal(this.src, 'Gumriadi Tambunan, S.Sos., S.Pd', 'Waka Kesiswaan')"
                              class="w-24 h-24 rounded-full border-2 border-emerald-200 object-cover bg-gray-100 cursor-pointer hover:scale-105 transition-transform">
@@ -136,7 +132,6 @@
                 {{-- Waka Sarpras --}}
                 <div class="bg-white p-4 rounded-xl shadow-lg border-t-4 border-teal-600 hover:shadow-xl transition-all">
                     <div class="flex items-center space-x-4">
-                        {{-- FOTO WAKA (DIPERBESAR) --}}
                         <img src="{{ asset('images/profil-foto/rasyid.jpg') }}" 
                              onclick="openModal(this.src, 'M. Rasyid Pulungan, S.Pd', 'Waka Sarpras')"
                              class="w-24 h-24 rounded-full border-2 border-teal-200 object-cover bg-gray-100 cursor-pointer hover:scale-105 transition-transform">
@@ -153,12 +148,12 @@
                 
                 {{-- Bendahara Unit --}}
                 <div class="bg-white p-3 rounded-lg shadow-md border border-gray-100 flex items-center space-x-3 hover:bg-gray-50">
-                    <img src="{{ asset('images/profil-foto/heri.jpg') }}" 
-                         onclick="openModal(this.src, 'Heri Syahputra A.P, S.Pd., Gr', 'Bendahara Unit')"
+                    <img src="{{ asset('images/profil-foto/rasyid.jpg') }}" 
+                         onclick="openModal(this.src, 'M. Rasyid Pulungan, S.Pd', 'Bendahara Unit')"
                          class="w-20 h-20 rounded-full object-cover bg-gray-100 cursor-pointer hover:scale-110 transition-transform">
                     <div>
                         <p class="text-[10px] font-bold text-green-700 uppercase">Bendahara Unit</p>
-                        <p class="text-xs font-semibold text-gray-800 leading-tight">Heri Syahputra A.P, S.Pd., Gr</p>
+                        <p class="text-xs font-semibold text-gray-800 leading-tight">M. Rasyid Pulungan, S.Pd</p>
                     </div>
                 </div>
 
@@ -335,12 +330,12 @@
 
                                 {{-- Matematika Peminatan --}}
                                 <div class="flex items-center space-x-3 p-2 rounded-lg hover:bg-emerald-50 transition-colors border border-transparent hover:border-emerald-100">
-                                    <img src="{{ asset('images/profil-foto/sri rahayu.jpg') }}" 
+                                    <img src="{{ asset('images/profil-foto/farah.jpg') }}" 
                                          onclick="openModal(this.src, 'Sri Rahayu Marpaung, S.Pd', 'Guru Matematika Peminatan')"
                                          class="w-16 h-16 rounded-full flex-shrink-0 object-cover bg-gray-100 cursor-pointer hover:scale-110 transition-transform">
                                     <div class="overflow-hidden">
                                         <p class="text-[10px] font-bold text-emerald-600 uppercase truncate">Matematika Peminatan</p>
-                                        <p class="text-xs font-bold text-gray-800 truncate">Sri Rahayu Marpaung, S.Pd</p>
+                                        <p class="text-xs font-bold text-gray-800 truncate">Farah Diba, S.Pd., Gr </p>
                                     </div>
                                 </div>
 
@@ -373,7 +368,7 @@
                                          class="w-16 h-16 rounded-full flex-shrink-0 object-cover bg-gray-100 cursor-pointer hover:scale-110 transition-transform">
                                     <div class="overflow-hidden">
                                         <p class="text-[10px] font-bold text-emerald-600 uppercase truncate">Sejarah</p>
-                                        <p class="text-xs font-bold text-gray-800 truncate">Sri Rahayu, S.Pd</p>
+                                        <p class="text-xs font-bold text-gray-800 truncate">Sri Rahayu Marpaung, S.Pd</p>
                                     </div>
                                 </div>
 
@@ -412,12 +407,12 @@
 
                                 {{-- PPKn --}}
                                 <div class="flex items-center space-x-3 p-2 rounded-lg hover:bg-emerald-50 transition-colors border border-transparent hover:border-emerald-100">
-                                    <img src="{{ asset('images/profil-foto/esty.jpg') }}" 
+                                    <img src="{{ asset('images/profil-foto/tety.jpg') }}" 
                                          onclick="openModal(this.src, 'Esty Karisma Putri, S.Pd., Gr', 'Guru PPKn')"
                                          class="w-16 h-16 rounded-full flex-shrink-0 object-cover bg-gray-100 cursor-pointer hover:scale-110 transition-transform">
                                     <div class="overflow-hidden">
                                         <p class="text-[10px] font-bold text-emerald-600 uppercase truncate">PPKn</p>
-                                        <p class="text-xs font-bold text-gray-800 truncate">Esty Karisma Putri, S.Pd., Gr</p>
+                                        <p class="text-xs font-bold text-gray-800 truncate">Tety Mariana Maruwu, S.Pd., Gr</p>
                                     </div>
                                 </div>
 
@@ -498,17 +493,6 @@
                                     </div>
                                 </div>
 
-                                {{-- BK --}}
-                                <div class="flex items-center space-x-3 p-2 rounded-lg hover:bg-emerald-50 transition-colors border border-transparent hover:border-emerald-100">
-                                    <img src="{{ asset('images/profil-foto/diajeng.jpg') }}" 
-                                         onclick="openModal(this.src, 'Diajeng Tri Utami, S.Pd., Gr', 'Guru BK')"
-                                         class="w-16 h-16 rounded-full flex-shrink-0 object-cover bg-gray-100 cursor-pointer hover:scale-110 transition-transform">
-                                    <div class="overflow-hidden">
-                                        <p class="text-[10px] font-bold text-emerald-600 uppercase truncate">Bimbingan & Konseling</p>
-                                        <p class="text-xs font-bold text-gray-800 truncate">Diajeng Tri Utami, S.Pd., Gr</p>
-                                    </div>
-                                </div>
-
                             </div>
                         </div>
                     </div>
@@ -517,20 +501,22 @@
             </div>
 
             {{-- Level 6: Tenaga Kependidikan --}}
-            <div data-aos="fade-up" data-aos-delay="600" class="mt-12">
-                <h3 class="text-xl font-bold text-gray-800 border-l-4 border-teal-600 pl-4 mb-6 uppercase tracking-wide">Tenaga Kependidikan</h3>
+            <div class="mt-16 text-center" data-aos="fade-up"> {{-- Added margin top here --}}
+                <div class="inline-block bg-gradient-to-r from-teal-600 to-green-600 text-white px-8 py-3 rounded-2xl shadow-lg mb-8">
+                    <h3 class="text-xl md:text-2xl font-bold uppercase tracking-wide">Tenaga Kependidikan</h3>
+                </div>
                 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto text-left">
                     
                     {{-- TU Unit SMP --}}
                     <div class="bg-white p-4 rounded-xl shadow border border-gray-100 hover:shadow-lg transition-all group hover:-translate-y-1">
                         <div class="flex items-center space-x-4">
-                            <img src="{{ asset('images/profil-foto/vira.jpg') }}" 
-                                 onclick="openModal(this.src, 'Vira Anjani, S.Kom', 'TU Unit SMP')"
+                            <img src="{{ asset('images/profil-foto/mutia.jpg') }}" 
+                                 onclick="openModal(this.src, 'Mutia Dewi, S.Kom', 'TU Unit SMP')"
                                  class="w-20 h-20 rounded-full border-2 border-teal-100 object-cover bg-gray-100 cursor-pointer hover:scale-110 transition-transform">
                             <div>
                                 <p class="text-[10px] font-bold uppercase text-teal-600 bg-teal-50 px-2 py-0.5 rounded inline-block mb-1">Tata Usaha</p>
-                                <p class="text-sm font-bold text-gray-800 leading-tight">Vira Anjani, S.Kom</p>
+                                <p class="text-sm font-bold text-gray-800 leading-tight">Mutia Dewi, S.Kom</p>
                             </div>
                         </div>
                     </div>
@@ -565,24 +551,11 @@
                     <div class="bg-white p-4 rounded-xl shadow border border-gray-100 hover:shadow-lg transition-all group hover:-translate-y-1">
                         <div class="flex items-center space-x-4">
                             <img src="{{ asset('images/profil-foto/diajeng.jpg') }}" 
-                                 onclick="openModal(this.src, 'Diajeng Tri Utami, S.Pd., Gr', 'Guru BK')"
+                                 onclick="openModal(this.src, 'Diajeng Tri Utami, S.Pd', 'Guru BK')"
                                  class="w-20 h-20 rounded-full border-2 border-teal-100 object-cover bg-gray-100 cursor-pointer hover:scale-110 transition-transform">
                             <div>
                                 <p class="text-[10px] font-bold uppercase text-teal-600 bg-teal-50 px-2 py-0.5 rounded inline-block mb-1">Guru BK</p>
                                 <p class="text-sm font-bold text-gray-800 leading-tight">Diajeng Tri Utami, S.Pd</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    {{-- GMP PJOK --}}
-                    <div class="bg-white p-4 rounded-xl shadow border border-gray-100 hover:shadow-lg transition-all group hover:-translate-y-1">
-                        <div class="flex items-center space-x-4">
-                            <img src="{{ asset('images/profil-foto/fitra.jpg') }}" 
-                                 onclick="openModal(this.src, 'Fitra Ramadhana M, S.Pd., Gr', 'GMP PJOK')"
-                                 class="w-20 h-20 rounded-full border-2 border-teal-100 object-cover bg-gray-100 cursor-pointer hover:scale-110 transition-transform">
-                            <div>
-                                <p class="text-[10px] font-bold uppercase text-teal-600 bg-teal-50 px-2 py-0.5 rounded inline-block mb-1">GMP PJOK</p>
-                                <p class="text-sm font-bold text-gray-800 leading-tight">Fitra Ramadhana, S.Pd</p>
                             </div>
                         </div>
                     </div>
@@ -608,17 +581,10 @@
 
     {{-- MODAL (POPUP GAMBAR) --}}
     <div id="photoModal" class="fixed inset-0 z-50 hidden overflow-y-auto" aria-labelledby="modal-title" role="dialog" aria-modal="true">
-        {{-- Overlay Gelap Blur --}}
         <div class="flex items-center justify-center min-h-screen px-4 pt-4 pb-20 text-center sm:block sm:p-0">
             <div class="fixed inset-0 bg-gray-900/80 backdrop-blur-sm transition-opacity" aria-hidden="true" onclick="closeModal()"></div>
-
-            {{-- Trik untuk centering --}}
             <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
-
-            {{-- Konten Modal --}}
             <div class="relative inline-block align-bottom bg-white rounded-2xl text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-md w-full">
-                
-                {{-- Tombol Close --}}
                 <div class="absolute top-3 right-3 z-10">
                     <button type="button" onclick="closeModal()" class="bg-black/50 text-white rounded-full p-2 hover:bg-black/70 transition focus:outline-none shadow-lg">
                         <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -626,13 +592,9 @@
                         </svg>
                     </button>
                 </div>
-
-                {{-- Gambar Besar --}}
                 <div class="bg-gray-100 flex justify-center p-8">
                     <img id="modalImage" src="" alt="Foto Profil" class="w-64 h-64 rounded-full object-cover border-4 border-white shadow-xl ring-4 ring-green-500/20">
                 </div>
-
-                {{-- Informasi Teks --}}
                 <div class="bg-white px-6 pt-5 pb-8 sm:p-8 text-center">
                     <h3 class="text-2xl leading-tight font-bold text-gray-900 mb-2" id="modalName">Nama Guru</h3>
                     <p class="text-sm font-bold text-green-600 uppercase tracking-widest bg-green-50 inline-block px-4 py-1 rounded-full border border-green-100" id="modalTitle">Jabatan</p>
@@ -641,10 +603,10 @@
         </div>
     </div>
 
-    {{-- Footer (TIDAK BERUBAH) --}}
+    {{-- Footer --}}
     @include('components.footer')
 
-    {{-- SCRIPT SEDERHANA UNTUK MODAL --}}
+    {{-- SCRIPT --}}
     <script>
         function openModal(imageSrc, name, title) {
             document.getElementById('modalImage').src = imageSrc;
@@ -653,7 +615,6 @@
             
             const modal = document.getElementById('photoModal');
             modal.classList.remove('hidden');
-            // Animasi masuk sederhana
             const content = modal.querySelector('div.transform');
             content.classList.add('scale-100', 'opacity-100');
             content.classList.remove('scale-95', 'opacity-0');
@@ -664,7 +625,6 @@
             modal.classList.add('hidden');
         }
 
-        // Tutup modal dengan tombol ESC
         document.addEventListener('keydown', function(event) {
             if (event.key === "Escape") {
                 closeModal();

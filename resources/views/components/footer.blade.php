@@ -41,8 +41,8 @@
         </li>
         <li class="flex items-center gap-2">
           <i data-lucide="mail" class="w-5 h-5 text-yellow-400"></i>
-          <a href="mailto:khairulimamschool@gmail.com" class="hover:text-yellow-400">
-           smasit.khairulimam2011@gmail.com
+          <a href="mailto:yayasankhairulimam1@gmail.com" class="hover:text-yellow-400">
+           yayasankhairulimam1@gmail.com
           </a>
         </li>
       </ul>

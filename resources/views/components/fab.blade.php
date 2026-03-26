@@ -1,7 +1,7 @@
 {{-- Floating Buttons: WhatsApp & Scroll To Top --}}
 <div x-data="fab()" x-init="init()" class="fixed inset-0 pointer-events-none z-[60]">
   {{-- WhatsApp --}}
-  <a  href="https://wa.me/6281234567890"  {{-- ganti nomor --}}
+  <a  href="https://wa.me/6282274786151"  {{-- ganti nomor --}}
       target="_blank" rel="noopener"
       aria-label="Chat WhatsApp"
       class="pointer-events-auto fixed left-5 bottom-24 md:bottom-8 inline-flex items-center justify-center

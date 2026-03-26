@@ -54,33 +54,30 @@
                 </div>
 
                 <div class="relative">
-                     {{-- Connecting Line (Garis Jalan Berkelok) --}}
-                     <div class="hidden lg:block absolute top-0 left-1/2 -translate-x-1/2 w-[80%] h-full -z-10">
+                      {{-- Connecting Line (Garis Jalan Berkelok) --}}
+                      <div class="hidden lg:block absolute top-0 left-1/2 -translate-x-1/2 w-[80%] h-full -z-10">
                         <svg width="100%" height="100%" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="h-full">
                             <path d="M100,50 C250,50 250,150 400,150 C550,150 550,50 700,50" stroke="#dcfce7" stroke-width="8" stroke-linecap="round" stroke-dasharray="20 20" class="roadmap-path"/>
                             <path d="M700,50 C850,50 850,250 700,250 C550,250 550,350 400,350 C250,350 250,250 100,250" stroke="#dcfce7" stroke-width="8" stroke-linecap="round" stroke-dasharray="20 20" class="roadmap-path-reverse"/>
                         </svg>
-                     </div>
-                     
-                     {{-- Grid Langkah Online --}}
+                      </div>
+                      
+                      {{-- Grid Langkah Online --}}
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-y-20 relative z-10 px-4 lg:px-0">
                         
                         {{-- Step 1 --}}
                         <div class="roadmap-item flex flex-col items-center text-center group">
                             <div class="relative w-24 h-24 mb-6">
-                                {{-- Icon Container Unik --}}
                                 <div class="absolute inset-0 bg-green-100 rounded-[30%_70%_70%_30%/30%_30%_70%_70%] rotate-45 group-hover:rotate-90 transition-all duration-500 group-hover:bg-[#0B7A42]"></div>
                                 <div class="absolute inset-0 flex items-center justify-center z-10">
-                                    {{-- Ikon Lucu --}}
                                     <i class="fas fa-desktop text-4xl text-[#0B7A42] group-hover:text-white transition-colors duration-300"></i>
                                 </div>
-                                {{-- Nomor --}}
                                 <div class="absolute -top-2 -right-2 w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center text-sm font-bold text-[#064E2E] shadow-md border-2 border-white z-20">1</div>
                             </div>
                             <h3 class="text-xl font-bold text-gray-800 mb-2">Akses Website</h3>
                             <div class="bg-white p-4 rounded-2xl shadow-md border-b-4 border-[#0B7A42] max-w-xs">
                                 <p class="text-sm text-gray-600 leading-relaxed">
-                                    Buka laman <a href="https://ppdb.khairulimam.sch.id" class="text-blue-600 hover:underline font-medium">ppdb.khairulimam.sch.id</a> dan buat akun pendaftaran baru.
+                                    Buka laman <a href="https://sit-khairulimam.sch.id" class="text-blue-600 hover:underline font-medium">ppdb.khairulimam.sch.id</a> dan buat akun pendaftaran baru.
                                 </p>
                             </div>
                         </div>
@@ -97,7 +94,9 @@
                             <h3 class="text-xl font-bold text-gray-800 mb-2">Pembayaran</h3>
                             <div class="bg-white p-4 rounded-2xl shadow-md border-b-4 border-[#0B7A42] max-w-xs">
                                 <p class="text-sm text-gray-600 leading-relaxed">
-                                    Transfer biaya pendaftaran <strong>Rp 550.000</strong> via Virtual Account Bank Muamalat yang didapat.
+                                    Transfer Biaya pendaftaran dan <strong>Uang Pangkal 50%</strong> via Rekening Yayasan:<br>
+                                    <strong>Bank Mandiri 1050044669939</strong><br>
+                                   
                                 </p>
                             </div>
                         </div>
@@ -114,7 +113,7 @@
                             <h3 class="text-xl font-bold text-gray-800 mb-2">Lengkapi Data</h3>
                             <div class="bg-white p-4 rounded-2xl shadow-md border-b-4 border-[#0B7A42] max-w-xs">
                                 <p class="text-sm text-gray-600 leading-relaxed">
-                                    Login kembali, isi biodata lengkap dan unggah dokumen persyaratan digital (KK, Akta, dll).
+                                    Login kembali, isi biodata lengkap dan unggah persyaratan digital: <strong>Fotocopy KK, Akta, Pas Photo 3x4, NISN, & Ijazah</strong>.
                                 </p>
                             </div>
                         </div>
@@ -135,6 +134,7 @@
                                 </p>
                             </div>
                         </div>
+
                     </div>
                 </div>
             </div>
@@ -147,18 +147,18 @@
                 </div>
 
                 <div class="relative">
-                     {{-- Connecting Line (Garis Jalan Berkelok - Offline) --}}
-                     <div class="hidden lg:block absolute top-0 left-1/2 -translate-x-1/2 w-[80%] h-full -z-10">
+                      {{-- Connecting Line (Garis Jalan Berkelok - Offline) --}}
+                      <div class="hidden lg:block absolute top-0 left-1/2 -translate-x-1/2 w-[80%] h-full -z-10">
                         <svg width="100%" height="100%" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="h-full">
                             <path d="M100,50 C250,50 250,150 400,150 C550,150 550,50 700,50" stroke="#fef3c7" stroke-width="8" stroke-linecap="round" stroke-dasharray="20 20" class="roadmap-path-yellow"/>
                             <path d="M700,50 C850,50 850,250 700,250 C550,250 550,350 400,350 C250,350 250,250 100,250" stroke="#fef3c7" stroke-width="8" stroke-linecap="round" stroke-dasharray="20 20" class="roadmap-path-yellow-reverse"/>
                         </svg>
-                     </div>
+                      </div>
 
                     {{-- Grid Langkah Offline --}}
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-y-20 relative z-10 px-4 lg:px-0">
                         
-                        {{-- Step 1 --}}
+                        {{-- Step 1 (Offline) --}}
                         <div class="roadmap-item flex flex-col items-center text-center group">
                             <div class="relative w-24 h-24 mb-6">
                                 <div class="absolute inset-0 bg-yellow-100 rounded-[30%_70%_70%_30%/30%_30%_70%_70%] rotate-45 group-hover:rotate-90 transition-all duration-500 group-hover:bg-yellow-500"></div>
@@ -170,12 +170,12 @@
                             <h3 class="text-xl font-bold text-gray-800 mb-2">Kunjungi Sekolah</h3>
                             <div class="bg-white p-4 rounded-2xl shadow-md border-b-4 border-yellow-500 max-w-xs">
                                 <p class="text-sm text-gray-600 leading-relaxed">
-                                    Datang ke sekretariat PPDB di Gedung Sekolah pada jam kerja (Senin-Sabtu, 08.00 - 14.00 WIB).
+                                    Datang ke <strong>Front Office</strong> Sekolah pada jam kerja (Senin-Sabtu, 08.00 - 14.00 WIB).
                                 </p>
                             </div>
                         </div>
 
-                        {{-- Step 2 --}}
+                        {{-- Step 2 (Offline) --}}
                         <div class="roadmap-item flex flex-col items-center text-center group lg:mt-16">
                              <div class="relative w-24 h-24 mb-6">
                                 <div class="absolute inset-0 bg-yellow-100 rounded-[50%_50%_40%_60%/50%_40%_60%_50%] -rotate-12 group-hover:rotate-12 transition-all duration-500 group-hover:bg-yellow-500"></div>
@@ -184,15 +184,15 @@
                                 </div>
                                 <div class="absolute -top-2 -right-2 w-8 h-8 bg-[#0B7A42] rounded-full flex items-center justify-center text-sm font-bold text-white shadow-md border-2 border-white z-20">2</div>
                             </div>
-                            <h3 class="text-xl font-bold text-gray-800 mb-2">Beli Formulir</h3>
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Registrasi</h3>
                             <div class="bg-white p-4 rounded-2xl shadow-md border-b-4 border-yellow-500 max-w-xs">
                                 <p class="text-sm text-gray-600 leading-relaxed">
-                                    Lakukan pembayaran biaya pendaftaran Rp 550.000 secara tunai di loket pembayaran sekolah.
+                                    Lakukan pembayaran Biaya pendaftaran dan <strong>Uang Pangkal 50%</strong> secara tunai di loket pembayaran sekolah.
                                 </p>
                             </div>
                         </div>
 
-                        {{-- Step 3 --}}
+                        {{-- Step 3 (Offline) --}}
                         <div class="roadmap-item flex flex-col items-center text-center group">
                             <div class="relative w-24 h-24 mb-6">
                                 <div class="absolute inset-0 bg-yellow-100 rounded-[40%_60%_60%_40%/60%_50%_50%_40%] rotate-90 group-hover:rotate-180 transition-all duration-500 group-hover:bg-yellow-500"></div>
@@ -203,63 +203,75 @@
                             </div>
                             <h3 class="text-xl font-bold text-gray-800 mb-2">Isi & Serahkan</h3>
                             <div class="bg-white p-4 rounded-2xl shadow-md border-b-4 border-yellow-500 max-w-xs">
-                                <p class="text-sm text-gray-600 leading-relaxed">
-                                    Isi formulir manual dan serahkan beserta berkas fisik persyaratan (fotokopi KK, Akta, dll) ke petugas.
+                                <p class="text-sm text-gray-600 leading-relaxed text-left">
+                                    Isi formulir manual & serahkan berkas fisik (Masing-masing 2 Lembar):<br>
+                                    - Fotocopy KK, Akta, NISN<br>
+                                    - Fotocopy Ijazah (Menyusul)<br>
+                                    - Pas Photo 3x4<br>
+                                    - Materai 10.000 (4 Lembar)
                                 </p>
                             </div>
                         </div>
 
-                        {{-- Step 4 --}}
+                        {{-- Step 4 (MODIFIED: PELUNASAN [OFFLINE]) --}}
                         <div class="roadmap-item flex flex-col items-center text-center group lg:mt-16">
                             <div class="relative w-24 h-24 mb-6">
-                                <div class="absolute inset-0 bg-yellow-100 rounded-[70%_30%_30%_70%/50%_50%_50%_50%] -rotate-45 group-hover:rotate-0 transition-all duration-500 group-hover:bg-yellow-500"></div>
+                                {{-- Background Blob --}}
+                                <div class="absolute inset-0 bg-yellow-100 rounded-[60%_40%_30%_70%/60%_30%_70%_40%] rotate-12 group-hover:-rotate-12 transition-all duration-500 group-hover:bg-yellow-500 shadow-lg group-hover:shadow-yellow-500/50"></div>
+                                {{-- Icon --}}
                                 <div class="absolute inset-0 flex items-center justify-center z-10">
-                                    <i class="fas fa-ticket-alt text-4xl text-yellow-600 group-hover:text-white transition-colors duration-300"></i>
+                                    <i class="fas fa-file-invoice-dollar text-4xl text-yellow-600 group-hover:text-white transition-colors duration-300 transform group-hover:scale-110"></i>
                                 </div>
+                                {{-- Number Badge --}}
                                 <div class="absolute -top-2 -right-2 w-8 h-8 bg-[#0B7A42] rounded-full flex items-center justify-center text-sm font-bold text-white shadow-md border-2 border-white z-20">4</div>
                             </div>
-                            <h3 class="text-xl font-bold text-gray-800 mb-2">Terima Kartu Ujian</h3>
-                            <div class="bg-white p-4 rounded-2xl shadow-md border-b-4 border-yellow-500 max-w-xs">
+                            
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Pelunasan</h3>
+                            
+                            <div class="bg-white p-4 rounded-2xl shadow-md border-b-4 border-yellow-500 max-w-xs transition-transform duration-300 group-hover:-translate-y-1">
                                 <p class="text-sm text-gray-600 leading-relaxed">
-                                    Dapatkan kartu ujian fisik dari panitia sebagai bukti pendaftaran dan tunggu jadwal seleksi.
+                                    Lakukan <strong>pelunasan sisa pembayaran</strong> (Uang Pangkal & SPP Bulan Juli) secara tunai atau transfer sesuai arahan panitia.
                                 </p>
                             </div>
                         </div>
+
                     </div>
                 </div>
             </div>
 
-            {{-- TAHAP AKHIR (Daftar Ulang) - Shared Step (Gaya Roadmap Akhir) --}}
+            {{-- TAHAP AKHIR (Tes Kemampuan & Baju) --}}
             <div class="mt-24" data-aos="fade-up">
-                 {{-- Panah Penghubung Besar ke Bawah --}}
+                 {{-- Panah Penghubung --}}
                  <div class="flex justify-center mb-8">
                     <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg border-4 border-green-100 z-20 animate-bounce">
                         <i class="fas fa-chevron-down text-3xl text-[#0B7A42]"></i>
                     </div>
                  </div>
 
-                 {{-- Kotak Daftar Ulang Besar --}}
+                 {{-- Kotak Akhir --}}
                 <div class="max-w-4xl mx-auto text-center relative z-10">
                     <div class="bg-gradient-to-r from-[#064E2E] to-[#0B7A42] text-white p-10 rounded-[3rem] shadow-2xl relative overflow-hidden transform hover:scale-[1.02] transition-transform duration-300">
-                        {{-- Pattern Overlay Lucu --}}
+                        {{-- Pattern Overlay --}}
                         <div class="absolute top-0 right-0 -mr-16 -mt-16 w-48 h-48 bg-white opacity-10 rounded-full blur-3xl"></div>
                         <div class="absolute bottom-0 left-0 -ml-16 -mb-16 w-48 h-48 bg-yellow-400 opacity-10 rounded-full blur-3xl animate-pulse"></div>
                         
-                        {{-- Ikon Besar Daftar Ulang --}}
+                        {{-- Ikon --}}
                         <div class="w-28 h-28 mx-auto bg-white/20 rounded-full flex items-center justify-center mb-6 backdrop-blur-sm">
-                            <i class="fas fa-user-graduate text-6xl text-yellow-300"></i>
+                            {{-- Menggunakan ikon tshirt/baju --}}
+                            <i class="fas fa-tshirt text-6xl text-yellow-300"></i>
                         </div>
 
-                        <h3 class="text-3xl font-bold mb-4 tracking-wide">🎉 Tahap Akhir: Daftar Ulang</h3>
+                        {{-- JUDUL DAN DESKRIPSI YANG DIUBAH --}}
+                        <h3 class="text-3xl font-bold mb-4 tracking-wide">🎉 Tahap Akhir: Tes Kemampuan & Pengambilan Baju</h3>
                         <p class="mb-8 text-green-50 text-lg max-w-2xl mx-auto leading-relaxed">
-                            Selamat! Setelah dinyatakan <strong>LULUS</strong> seleksi, langkah terakhir adalah melakukan daftar ulang, menandatangani akad pendidikan, dan resmi menjadi bagian dari kami.
+                            Selamat! Setelah dinyatakan <strong>LULUS</strong> seleksi, langkah terakhir adalah mengikuti tes pemetaan kemampuan siswa dan pengambilan seragam sekolah.
                         </p>
                         
                         <div class="flex flex-col sm:flex-row justify-center gap-5">
                             <a href="#" class="inline-flex items-center justify-center gap-3 bg-yellow-400 hover:bg-yellow-500 text-[#064E2E] px-8 py-4 rounded-full font-bold shadow-lg transition-all hover:-translate-y-1">
                                 <i class="fas fa-file-download text-xl"></i> Unduh Brosur PPDB
                             </a>
-                            <a href="https://wa.me/6281234567890" target="_blank" class="inline-flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border-2 border-white text-white px-8 py-4 rounded-full font-bold transition-all hover:-translate-y-1 backdrop-blur-sm">
+                            <a href="https://wa.me/6282274786151" target="_blank" class="inline-flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 border-2 border-white text-white px-8 py-4 rounded-full font-bold transition-all hover:-translate-y-1 backdrop-blur-sm">
                                 <i class="fab fa-whatsapp text-xl"></i> Hubungi Panitia
                             </a>
                         </div>
@@ -358,5 +370,6 @@
         .rounded-[50%_50%_40%_60%/50%_40%_60%_50%] { border-radius: 50% 50% 40% 60% / 50% 40% 60% 50%; }
         .rounded-[40%_60%_60%_40%/60%_50%_50%_40%] { border-radius: 40% 60% 60% 40% / 60% 50% 50% 40%; }
         .rounded-[70%_30%_30%_70%/50%_50%_50%_50%] { border-radius: 70% 30% 30% 70% / 50% 50% 50% 50%; }
+        .rounded-[60%_40%_30%_70%/60%_30%_70%_40%] { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
     </style>
 @endsection

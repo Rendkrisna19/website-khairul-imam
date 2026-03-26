@@ -53,7 +53,7 @@
                             {{-- FOTO YAYASAN (BESAR) --}}
                             <div class="relative group flex-shrink-0">
                                 <div class="absolute -inset-1 bg-white/40 rounded-full blur opacity-50 group-hover:opacity-100 transition duration-500"></div>
-                                <img src="{{ asset('images/smp/khairul.jpg') }}" 
+                                <img src="{{ asset('images/profil-foto/khairul.jpg') }}" 
                                      alt="H. Khairul Imam" 
                                      onclick="openModal(this.src, 'H. Khairul Imam', 'Ketua Yayasan')"
                                      class="relative w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-white shadow-lg object-cover bg-gray-200 cursor-pointer hover:scale-105 transition-transform duration-300">
@@ -283,6 +283,28 @@
                             </div>
                         </div>
                     </div>
+                    <div class="bg-white p-4 rounded-xl shadow border border-gray-100 hover:shadow-lg transition-all group hover:-translate-y-1">
+                        <div class="flex items-center space-x-4">
+                            <img src="{{ asset('images/profil-foto/fitra.jpg') }}" 
+                                 onclick="openModal(this.src, 'Fitra Ramadhana M, S.Pd., Gr', 'GMP PJOK')"
+                                 class="w-16 h-16 rounded-full border-2 border-teal-100 object-cover bg-gray-100 cursor-pointer hover:scale-110 transition-transform">
+                            <div>
+                                <p class="text-[10px] font-bold uppercase text-teal-600 bg-teal-50 px-2 py-0.5 rounded inline-block mb-1">GMP PJOK</p>
+                                <p class="text-sm font-bold text-gray-800 leading-tight">Fitra Ramadhana, S.Pd., Gr</p>
+                            </div>
+                        </div>
+                    </div>
+                      <div class="bg-white p-4 rounded-xl shadow border border-gray-100 hover:shadow-lg transition-all group hover:-translate-y-1">
+                        <div class="flex items-center space-x-4">
+                            <img src="{{ asset('images/profil-foto/diajeng.jpg') }}" 
+                                 onclick="openModal(this.src, 'Diajeng Tri Utami, S.Pd., Gr', 'Guru BK')"
+                                 class="w-16 h-16 rounded-full border-2 border-teal-100 object-cover bg-gray-100 cursor-pointer hover:scale-110 transition-transform">
+                            <div>
+                                <p class="text-[10px] font-bold uppercase text-teal-600 bg-teal-50 px-2 py-0.5 rounded inline-block mb-1">Guru BK</p>
+                                <p class="text-sm font-bold text-gray-800 leading-tight">Diajeng Tri Utami, S.Pd</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -332,20 +354,10 @@
                     </div>
 
                     {{-- Bimbingan Konseling --}}
-                    <div class="bg-white p-4 rounded-xl shadow border border-gray-100 hover:shadow-lg transition-all group hover:-translate-y-1">
-                        <div class="flex items-center space-x-4">
-                            <img src="{{ asset('images/profil-foto/diajeng.jpg') }}" 
-                                 onclick="openModal(this.src, 'Diajeng Tri Utami, S.Pd., Gr', 'Guru BK')"
-                                 class="w-16 h-16 rounded-full border-2 border-teal-100 object-cover bg-gray-100 cursor-pointer hover:scale-110 transition-transform">
-                            <div>
-                                <p class="text-[10px] font-bold uppercase text-teal-600 bg-teal-50 px-2 py-0.5 rounded inline-block mb-1">Guru BK</p>
-                                <p class="text-sm font-bold text-gray-800 leading-tight">Diajeng Tri Utami, S.Pd</p>
-                            </div>
-                        </div>
-                    </div>
+                  
 
                     {{-- GMP PJOK --}}
-                    <div class="bg-white p-4 rounded-xl shadow border border-gray-100 hover:shadow-lg transition-all group hover:-translate-y-1">
+                    {{-- <div class="bg-white p-4 rounded-xl shadow border border-gray-100 hover:shadow-lg transition-all group hover:-translate-y-1">
                         <div class="flex items-center space-x-4">
                             <img src="{{ asset('images/profil-foto/fitra.jpg') }}" 
                                  onclick="openModal(this.src, 'Fitra Ramadhana M, S.Pd., Gr', 'GMP PJOK')"
@@ -355,7 +367,7 @@
                                 <p class="text-sm font-bold text-gray-800 leading-tight">Fitra Ramadhana, S.Pd</p>
                             </div>
                         </div>
-                    </div>
+                    </div> --}}
 
                     {{-- Satpam --}}
                     <div class="bg-white p-4 rounded-xl shadow border border-gray-100 hover:shadow-lg transition-all group hover:-translate-y-1">

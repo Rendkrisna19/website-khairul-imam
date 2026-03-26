@@ -92,13 +92,13 @@
                     </h4>
                     <div class="space-y-4 text-gray-700 leading-relaxed">
                         <p>
-                            [GANTI TEKS INI] Dengan rasa syukur, kami menyambut Anda di rumah digital Yayasan Khairul Imam. Pendidikan adalah investasi peradaban. Kami berkomitmen penuh untuk tidak hanya mencetak generasi yang unggul secara akademis, tetapi juga kokoh dalam iman dan mulia dalam akhlak.
+                            Dengan rasa syukur, kami menyambut Anda di rumah digital Yayasan Khairul Imam. Pendidikan adalah investasi peradaban. Kami berkomitmen penuh untuk tidak hanya mencetak generasi yang unggul secara akademis, tetapi juga kokoh dalam iman dan mulia dalam akhlak.
                         </p>
                         <p>
-                            [GANTI TEKS INI] Website ini adalah wujud ikhtiar kami untuk beradaptasi dengan zaman, memberikan pelayanan informasi yang cepat dan akurat. Manfaatkanlah sebagai jendela untuk melihat dedikasi kami.
+                           Website ini adalah wujud ikhtiar kami untuk beradaptasi dengan zaman, memberikan pelayanan informasi yang cepat dan akurat. Manfaatkanlah sebagai jendela untuk melihat dedikasi kami.
                         </p>
                         <p>
-                            [GANTI TEKS INI] Mari bersama-sama kita dukung putra-putri kita menjadi insan kamil yang bermanfaat bagi umat dan bangsa. Jazakumullah Khairan Katsiran.
+                             Mari bersama-sama kita dukung putra-putri kita menjadi insan kamil yang bermanfaat bagi umat dan bangsa. Jazakumullah Khairan Katsiran.
                         </p>
                     </div>
                 </div>
